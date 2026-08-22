@@ -3,150 +3,385 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>cusb.link</title>
+  <title>cusb.link &mdash; Central University of South Bihar Student Community</title>
   <meta name="description" content="cusb.link is a student-driven GitHub community for Central University of South Bihar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar fade-up">
-      <a class="brand" href="#top" aria-label="cusb.link home">
-        <span class="mark">c</span>
-        <span>cusb.link</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#community">Community</a>
-        <a href="#projects">Updates</a>
+
+  <!-- Top utility bar -->
+  <div class="utility-bar">
+    <div class="wrap utility-inner">
+      <div class="utility-left">
+        <span>Government of India</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <span>Central University of South Bihar</span>
+      </div>
+      <div class="utility-right">
+        <a href="mailto:link@cusb.link">link@cusb.link</a>
         <a href="https://github.com/cusblink" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="cusb.link home">
+        <span class="crest">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <text x="24" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="currentColor">c</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>cusb.link</strong>
+          <em>Student Community &middot; Central University of South Bihar</em>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#campus">Campus Life</a>
+        <a href="#notices">Notices</a>
+        <a href="#community">Community</a>
+        <a class="nav-cta" href="https://github.com/cusblink" target="_blank" rel="noreferrer">GitHub</a>
       </nav>
-    </header>
 
-    <main id="top">
-      <section class="hero">
-        <article class="panel hero-main fade-up delay-1">
-          <div class="eyebrow">Central University of South Bihar community hub</div>
-          <h1>Collective reasoning, reworked for the web.</h1>
-          <p class="lede">
-            cusb.link is a student-driven GitHub community for Central University of South Bihar. The page keeps the formal, information-first tone of the university site, while presenting it with a cleaner and more contemporary interface.
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero banner -->
+    <section class="hero-banner">
+      <div class="wrap hero-inner">
+        <div class="hero-content reveal">
+          <span class="hero-eyebrow">Student-Driven Initiative</span>
+          <h1>Collective reasoning, <br />reworked for the web.</h1>
+          <p class="hero-lede">
+            cusb.link is a student-driven GitHub community for Central University of South Bihar.
+            We keep the formal, information-first spirit of the university while presenting it
+            with a cleaner, more contemporary interface.
           </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/cusblink" target="_blank" rel="noreferrer">View on GitHub</a>
-            <a class="btn btn-secondary" href="mailto:link@cusb.link">Contact the team</a>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="https://github.com/cusblink" target="_blank" rel="noreferrer">View on GitHub</a>
+            <a class="btn btn-ghost" href="mailto:link@cusb.link">Contact the team</a>
           </div>
-        </article>
-
-        <aside class="hero-side">
-          <div class="panel stat-card fade-up delay-2">
-            <div class="stat-label">Community identity</div>
-            <p class="stat-value">cusb.link</p>
-            <p class="stat-copy">A concise landing page for the org, styled with the same calm and structured rhythm used on academic sites.</p>
+        </div>
+        <aside class="hero-aside reveal delay-1">
+          <div class="hero-card">
+            <div class="hero-card-label">University Snapshot</div>
+            <dl class="snapshot-list">
+              <div><dt>Established</dt><dd>2009</dd></div>
+              <div><dt>Location</dt><dd>Gaya, Bihar</dd></div>
+              <div><dt>Type</dt><dd>Central University</dd></div>
+              <div><dt>Status</dt><dd><span class="badge badge-live">Student community</span></dd></div>
+            </dl>
           </div>
-
-          <div class="panel status-list fade-up delay-3">
-            <div class="status-item">
-              <span class="dot blue"></span>
-              <div>
-                <strong>Location</strong>
-                <span>India</span>
-              </div>
-            </div>
-            <div class="status-item">
-              <span class="dot"></span>
-              <div>
-                <strong>Contact</strong>
-                <span><a href="mailto:link@cusb.link">link@cusb.link</a></span>
-              </div>
-            </div>
-            <div class="status-item">
-              <span class="dot blue"></span>
-              <div>
-                <strong>Note</strong>
-                <span>Student community with no official affiliation to CUSB.</span>
-              </div>
-            </div>
+          <div class="hero-card tinted">
+            <p class="note">A concise landing page styled with the calm, structured rhythm of academic sites &mdash; with no official affiliation to CUSB.</p>
           </div>
         </aside>
-      </section>
+      </div>
+      <div class="hero-stripe" aria-hidden="true"></div>
+    </section>
 
-      <section id="about" class="panel section alt fade-up delay-1">
-        <div class="section-head">
-          <div>
-            <h2>About the community</h2>
-            <p>A public-facing home for the student-driven initiative and its work.</p>
-          </div>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3>About University</h3>
-            <p>Present the org clearly and formally so visitors understand what the community does at a glance.</p>
-          </div>
-          <div class="card">
-            <h3>Quick links</h3>
-            <p>Bring the most relevant destinations into one clean space, similar to the utility-first structure of the university homepage.</p>
-          </div>
-          <div class="card">
-            <h3>Modern presentation</h3>
-            <p>Keep the layout current and polished without losing the calm, institutional feeling associated with academic sites.</p>
-          </div>
-        </div>
-      </section>
+    <!-- Quick links strip -->
+    <section class="quick-strip">
+      <div class="wrap quick-inner">
+        <a href="#about" class="quick-link"><span class="qi">01</span> About University</a>
+        <a href="#academics" class="quick-link"><span class="qi">02</span> Academics</a>
+        <a href="#campus" class="quick-link"><span class="qi">03</span> Campus Life</a>
+        <a href="#notices" class="quick-link"><span class="qi">04</span> Notices</a>
+        <a href="#community" class="quick-link"><span class="qi">05</span> Community</a>
+      </div>
+    </section>
 
-      <section id="community" class="panel section fade-up delay-2">
-        <div class="section-head">
-          <div>
-            <h2>Community highlights</h2>
-            <p>Concise signals that explain the shape of the org.</p>
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">About</span>
+          <h2>About the University</h2>
+          <p class="section-intro">A public-facing home for the student-driven initiative and its work.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-block reveal">
+            <h3>Our Roots</h3>
+            <p>Central University of South Bihar (CUSB) was established in 2009 by an Act of Parliament under the Central Universities Act, 2009. Originally operating from temporary premises in Patna, the university moved to its permanent campus at Panchanpur, Gaya in 2018.</p>
+            <p>The university has grown into a hub for interdisciplinary teaching and research in the social sciences, sciences, and humanities, serving students from across India.</p>
+          </article>
+          <article class="about-block reveal delay-1">
+            <h3>Vision & Mission</h3>
+            <p>To create knowledge through rigorous scholarship and to nurture socially committed citizens who contribute meaningfully to nation-building.</p>
+            <p>The community at cusb.link echoes this spirit &mdash; open collaboration, student-led innovation, and a GitHub-first approach to sharing our work with the world.</p>
+          </article>
+          <article class="about-block reveal delay-2">
+            <h3>At a Glance</h3>
+            <ul class="facts">
+              <li><span>Schools</span><strong>11 Schools & 29 Departments</strong></li>
+              <li><span>Campus</span><strong>300 acres at Panchanpur, Gaya</strong></li>
+              <li><span>Programmes</span><strong>UG, PG, M.Phil & Ph.D.</strong></li>
+              <li><span>Vice Chancellor</span><strong>Prof. Kameshwar Nath Singh</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academics -->
+    <section id="academics" class="section section-shade">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">Academics</span>
+          <h2>Schools & Departments</h2>
+          <p class="section-intro">CUSB organises its teaching and research across eleven schools. Here are a few highlights.</p>
+        </div>
+        <div class="schools-grid">
+          <div class="school-card reveal">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 9l9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 11v5c0 1 2 2 5 2s5-1 5-2v-5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>School of Earth & Environmental Sciences</h3>
+            <p>Research and teaching in environmental management, disaster studies, and sustainability science.</p>
+          </div>
+          <div class="school-card reveal delay-1">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>School of Media, Arts & Aesthetics</h3>
+            <p>Postgraduate programmes in mass communication, visual culture, and performative traditions.</p>
+          </div>
+          <div class="school-card reveal delay-2">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>School of Law & Governance</h3>
+            <p>Interdisciplinary legal education addressing constitutionalism, governance, and public policy.</p>
+          </div>
+          <div class="school-card reveal">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>School of Physical & Chemical Sciences</h3>
+            <p>Core and applied research in physics, chemistry, and interdisciplinary computational science.</p>
+          </div>
+          <div class="school-card reveal delay-1">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 19V8l6-4 6 4v11M9 19v-6h6v6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>School of Technology</h3>
+            <p>Computer science, statistics, and technology programmes fostering data-driven problem solving.</p>
+          </div>
+          <div class="school-card reveal delay-2">
+            <div class="school-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 7c0-2 3-3 7-3s7 1 7 3-3 3-7 3-7-1-7-3ZM5 7v10c0 2 3 3 7 3s7-1 7-3V7" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>School of Languages & Literature</h3>
+            <p>Comparative literary studies, translation, and the preservation of regional language traditions.</p>
           </div>
         </div>
-        <div class="pill-row">
+      </div>
+    </section>
+
+    <!-- Campus Life -->
+    <section id="campus" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">Campus Life</span>
+          <h2>Life at Panchanpur</h2>
+          <p class="section-intro">The campus at Gaya blends academic rigour with green, open spaces.</p>
+        </div>
+        <div class="campus-layout">
+          <article class="campus-feature reveal">
+            <div class="campus-figure" aria-hidden="true">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="240" fill="#2d4a3e"/>
+                <path d="M0 160 L70 90 L120 130 L180 70 L250 110 L330 60 L400 100 L400 240 L0 240 Z" fill="#3d6651"/>
+                <path d="M0 180 L80 130 L160 160 L240 110 L320 150 L400 120 L400 240 L0 240 Z" fill="#4d7a5f"/>
+                <circle cx="330" cy="60" r="28" fill="#e8b84a" opacity="0.85"/>
+                <rect x="150" y="150" width="100" height="60" fill="#7a1f2b" opacity="0.9"/>
+                <polygon points="150,150 200,120 250,150" fill="#9b2a3a"/>
+                <rect x="185" y="170" width="30" height="40" fill="#f4e8d0"/>
+              </svg>
+            </div>
+            <div class="campus-body">
+              <h3>A Campus Among Fields</h3>
+              <p>The 300-acre permanent campus sits between agricultural land and the rising terrain toward the historical hills of Gaya. The main academic block, library, and hostels frame a central green where students gather through the day.</p>
+              <p>Residential life shapes the culture here &mdash; hostels host festivals, study circles, and late-night discussions that spill into the courtyards at dawn.</p>
+            </div>
+          </article>
+          <aside class="campus-side reveal delay-1">
+            <div class="side-card">
+              <h4>Hostels</h4>
+              <p>Separate hostels for men and women, with capacity growing alongside intake.</p>
+            </div>
+            <div class="side-card">
+              <h4>Central Library</h4>
+              <p>A growing collection of print and digital resources, with reading halls open late.</p>
+            </div>
+            <div class="side-card">
+              <h4>Sports & Fitness</h4>
+              <p>Cricket, football, basketball, and indoor games courts near the residential blocks.</p>
+            </div>
+            <div class="side-card">
+              <h4>Clubs & Societies</h4>
+              <p>Cultural, literary, tech, and social service cells run by the student union.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices -->
+    <section id="notices" class="section section-shade">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">Notices</span>
+          <h2>Latest Updates</h2>
+          <p class="section-intro">The public repositories and initiatives currently visible on the organisation.</p>
+        </div>
+        <div class="notice-board">
+          <article class="notice reveal">
+            <span class="notice-date">22 Aug<span>2026</span></span>
+            <div class="notice-body">
+              <h3><a href="https://github.com/cusblink/.github" target="_blank" rel="noreferrer">.github profile repository</a></h3>
+              <p>Org profile and shared community defaults now public on the cusblink organisation.</p>
+              <span class="notice-tag">Repository</span>
+            </div>
+          </article>
+          <article class="notice reveal delay-1">
+            <span class="notice-date">14 Aug<span>2026</span></span>
+            <div class="notice-body">
+              <h3><a href="https://github.com/cusblink/cusb.link" target="_blank" rel="noreferrer">cusb.link homepage</a></h3>
+              <p>This homepage repository and the site behind it, released under GPL-3.0.</p>
+              <span class="notice-tag">Open Source</span>
+            </div>
+          </article>
+          <article class="notice reveal delay-2">
+            <span class="notice-date">02 Aug<span>2026</span></span>
+            <div class="notice-body">
+              <h3>Community call for contributors</h3>
+              <p>Looking for students interested in open source, documentation, and frontend work. Reach out via email.</p>
+              <span class="notice-tag notice-tag-soft">Call</span>
+            </div>
+          </article>
+          <article class="notice reveal">
+            <span class="notice-date">21 Jul<span>2026</span></span>
+            <div class="notice-body">
+              <h3>Design refresh</h3>
+              <p>Site look reworked to echo the calm, institutional palette of the university homepage.</p>
+              <span class="notice-tag notice-tag-soft">Update</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community -->
+    <section id="community" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">Community</span>
+          <h2>Community Highlights</h2>
+          <p class="section-intro">Concise signals that explain the shape of the org.</p>
+        </div>
+        <div class="community-grid">
+          <div class="community-stat reveal">
+            <strong>Student driven</strong>
+            <p>Built and maintained by CUSB students, for the wider community.</p>
+          </div>
+          <div class="community-stat reveal delay-1">
+            <strong>Open collaboration</strong>
+            <p>Every repository is public, welcoming contributions and review.</p>
+          </div>
+          <div class="community-stat reveal delay-2">
+            <strong>GitHub-first</strong>
+            <p>Versioning, issues, and discussion all live on the cusblink organisation.</p>
+          </div>
+          <div class="community-stat reveal">
+            <strong>Link hub</strong>
+            <p>A single, clean destination connecting the community's scattered work.</p>
+          </div>
+        </div>
+        <div class="pill-row reveal delay-1">
           <span class="pill">Student driven</span>
           <span class="pill">Open collaboration</span>
           <span class="pill">CUSB-focused</span>
           <span class="pill">GitHub-first</span>
           <span class="pill">Link hub</span>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="projects" class="panel section fade-up delay-3">
-        <div class="section-head">
-          <div>
-            <h2>Latest updates</h2>
-            <p>The public repositories currently visible on the organization page.</p>
-          </div>
-        </div>
-        <div class="repo-list">
-          <a class="repo" href="https://github.com/cusblink/.github" target="_blank" rel="noreferrer">
-            <div>
-              <strong>.github</strong>
-              <span>Org profile and shared community defaults.</span>
-            </div>
-            <div class="repo-tag">Public</div>
-          </a>
-          <a class="repo" href="https://github.com/cusblink/cusb.link" target="_blank" rel="noreferrer">
-            <div>
-              <strong>cusb.link</strong>
-              <span>This homepage repo and the site behind it.</span>
-            </div>
-            <div class="repo-tag">GPL-3.0</div>
-          </a>
-        </div>
-      </section>
-
-      <section class="panel cta-panel fade-up delay-3" aria-label="Call to action">
+    <!-- CTA -->
+    <section class="cta-band reveal">
+      <div class="wrap cta-inner">
         <div>
           <h2>Follow the work</h2>
           <p>Browse the repositories or reach out if you want to contribute to the next iteration.</p>
         </div>
-        <div class="cta-row" style="margin: 0; justify-content: flex-end;">
-          <a class="btn btn-primary" href="https://github.com/orgs/cusblink/repositories" target="_blank" rel="noreferrer">Browse repositories</a>
+        <div class="cta-actions">
+          <a class="btn btn-gold" href="https://github.com/orgs/cusblink/repositories" target="_blank" rel="noreferrer">Browse repositories</a>
+          <a class="btn btn-outline" href="mailto:link@cusb.link">Email the team</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <div class="footnote">This is a student-driven community for Central University of South Bihar and has no affiliation to CUSB.</div>
-    </main>
-  </div>
+    <div class="footnote">This is a student-driven community for Central University of South Bihar and has no affiliation to CUSB.</div>
+  </main>
 
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-col footer-brand">
+        <span class="crest small">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <text x="24" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="currentColor">c</text>
+          </svg>
+        </span>
+        <strong>cusb.link</strong>
+        <p>A student-driven GitHub community for Central University of South Bihar.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About University</a>
+        <a href="#academics">Academics</a>
+        <a href="#campus">Campus Life</a>
+        <a href="#notices">Notices</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="https://github.com/cusblink" target="_blank" rel="noreferrer">GitHub Org</a>
+        <a href="https://github.com/cusblink/.github" target="_blank" rel="noreferrer">Org Profile</a>
+        <a href="https://github.com/orgs/cusblink/repositories" target="_blank" rel="noreferrer">All Repositories</a>
+        <a href="mailto:link@cusb.link">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>University</h4>
+        <a href="https://cusb.ac.in" target="_blank" rel="noreferrer">CUSB Official Site</a>
+        <span>Panchanpur, Gaya &mdash; Bihar</span>
+        <span>India</span>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="wrap footer-base-inner">
+        <span>&copy; <span id="year">2026</span> cusb.link &middot; Student community</span>
+        <span>No official affiliation to Central University of South Bihar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chat widget -->
   <div class="chat-widget" id="chat-widget">
     <button class="chat-toggle" id="chat-toggle" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chat-panel">
       <svg class="chat-toggle-icon icon-open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -157,10 +392,15 @@
       </svg>
     </button>
 
-    <section class="chat-panel panel" id="chat-panel" role="dialog" aria-label="cusb.link assistant" aria-hidden="true">
+    <section class="chat-panel" id="chat-panel" role="dialog" aria-label="cusb.link assistant" aria-hidden="true">
       <header class="chat-header">
         <div class="chat-header-title">
-          <span class="mark chat-mark">c</span>
+          <span class="crest tiny">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              <text x="24" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="currentColor">c</text>
+            </svg>
+          </span>
           <div>
             <strong>cusb.link Assistant</strong>
             <span>Ask about the community</span>
@@ -193,5 +433,46 @@
   </div>
 
   <script src="chat.js" defer></script>
+  <script>
+    // Mobile nav toggle
+    (() => {
+      const toggle = document.getElementById('menu-toggle');
+      const nav = document.querySelector('.main-nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.classList.toggle('active', open);
+      });
+      nav.addEventListener('click', (e) => {
+        if (e.target.tagName === 'A') {
+          nav.classList.remove('open');
+          toggle.classList.remove('active');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+
+    // Scroll reveal
+    (() => {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('reveal-in'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal-in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => io.observe(el));
+    })();
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
