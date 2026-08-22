@@ -1,0 +1,11 @@
+{
+  "name": "cusb-link",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "^7.5.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^6.0.0"
+  }
+}
