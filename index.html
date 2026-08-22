@@ -146,5 +146,52 @@
       <div class="footnote">This is a student-driven community for Central University of South Bihar and has no affiliation to CUSB.</div>
     </main>
   </div>
+
+  <div class="chat-widget" id="chat-widget">
+    <button class="chat-toggle" id="chat-toggle" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chat-panel">
+      <svg class="chat-toggle-icon icon-open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 5.5C4 4.67 4.67 4 5.5 4h13c.83 0 1.5.67 1.5 1.5v10c0 .83-.67 1.5-1.5 1.5H9l-4 4v-4H5.5C4.67 17 4 16.33 4 15.5v-10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+      <svg class="chat-toggle-icon icon-close" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <section class="chat-panel panel" id="chat-panel" role="dialog" aria-label="cusb.link assistant" aria-hidden="true">
+      <header class="chat-header">
+        <div class="chat-header-title">
+          <span class="mark chat-mark">c</span>
+          <div>
+            <strong>cusb.link Assistant</strong>
+            <span>Ask about the community</span>
+          </div>
+        </div>
+        <button class="chat-close" id="chat-close" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <div class="chat-messages" id="chat-messages" aria-live="polite">
+        <div class="chat-msg chat-msg-assistant">
+          <p>Hi! I'm the cusb.link assistant. Ask me about the community, our repositories, or how to get involved.</p>
+        </div>
+      </div>
+
+      <form class="chat-input-row" id="chat-form">
+        <textarea
+          id="chat-input"
+          class="chat-input"
+          placeholder="Type a message..."
+          rows="1"
+          aria-label="Message"
+        ></textarea>
+        <button type="submit" class="chat-send" id="chat-send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12l16-7-6.5 16-2.5-6.5L4 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="chat.js" defer></script>
 </body>
 </html>
